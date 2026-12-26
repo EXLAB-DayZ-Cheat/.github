@@ -1,0 +1,2 @@
+# .github
+EXLAB DayZ Cheat — Aimbot, esp and exploits for DayZ — one menu, full control. Full build with every module unlocked, BattlEye bypassed, updated 26.12.2026 for Windows 10/11.
